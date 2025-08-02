@@ -1,0 +1,43 @@
+# Arquivo para ignorar segredos e configurações locais
+# ===================================================
+# Arquivo de variáveis de ambiente com segredos
+.env
+
+# Arquivos de configuração de usuário do Visual Studio
+*.suo
+*.user
+
+# Arquivos de log
+*.log
+logs/
+
+
+# Artefatos de Compilação do .NET
+# ===============================
+# Pastas de saída da compilação
+[Bb]in/
+[Oo]bj/
+
+
+# Arquivos de Ambiente e IDE
+# ==========================
+# Pasta do Visual Studio
+.vs/
+
+# Pasta do Rider (JetBrains)
+.idea/
+
+# Pasta do VS Code
+.vscode/
+
+# Arquivos do macOS
+.DS_Store
+
+# Arquivos do Windows
+Thumbs.db
+
+
+# Arquivos de publicação do .NET
+# ==============================
+publish/
+*/publish/
